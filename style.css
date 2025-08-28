@@ -1,0 +1,12 @@
+body{
+    background-color: blue;
+    color: white;
+    font-size: 40px;
+    text-align: center;
+}
+
+img{
+    width: 360px;
+    height: 500px;
+    border-radius: 20px;
+}
